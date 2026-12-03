@@ -9,24 +9,17 @@ public class RLWorld : ModuleRules
     {
         PCHUsage = PCHUsageMode.UseExplicitOrSharedPCHs;
 
+        PublicIncludePaths.Add(ModuleDirectory);
+
         PublicDependencyModuleNames.AddRange(new string[] {
-            "Core",
-            "CoreUObject",
-            "Engine",
-            "InputCore",
-            "EnhancedInput",
-            "NavigationSystem",
-            "AIModule",
-            "Learning",
-            "LearningTraining",
-            "LearningAgents",
-            "LearningAgentsTraining",
+            "Core", "CoreUObject", "Engine",
+            "InputCore",  "EnhancedInput",
+            "NavigationSystem", "AIModule",
+            "Learning", "LearningTraining", "LearningAgents", "LearningAgentsTraining",
         });
 
         PrivateDependencyModuleNames.AddRange(new string[] { });
-
-        PublicIncludePaths.Add(Path.Combine(ModuleDirectory, "Public"));
-
+        
         // Uncomment if you are using Slate UI
         // PrivateDependencyModuleNames.AddRange(new string[] { "Slate", "SlateCore" });
 

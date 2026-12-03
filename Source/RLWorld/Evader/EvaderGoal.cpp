@@ -1,6 +1,6 @@
 // Fill out your copyright notice in the Description page of Project Settings.
 
-#include "Evader/EvaderGoal.h"
+#include "EvaderGoal.h"
 #include "NavigationSystem.h"
 
 AEvaderGoal::AEvaderGoal()

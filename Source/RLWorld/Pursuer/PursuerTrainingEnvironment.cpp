@@ -1,6 +1,6 @@
 // Fill out your copyright notice in the Description page of Project Settings.
 
-#include "Pursuer/PursuerTrainingEnvironment.h"
+#include "PursuerTrainingEnvironment.h"
 #include "Pursuer/PursuerAgent.h"
 #include "Evader/EvaderAgent.h"
 #include "Evader/EvaderGoal.h"

@@ -1,6 +1,6 @@
 // Fill out your copyright notice in the Description page of Project Settings.
 
-#include "Pursuer/PursuerInteractor.h"
+#include "PursuerInteractor.h"
 #include "Pursuer/PursuerAgent.h"
 #include "Evader/EvaderAgent.h"
 #include "LearningAgentsObservations.h"
