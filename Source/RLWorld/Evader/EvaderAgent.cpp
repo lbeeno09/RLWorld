@@ -3,7 +3,6 @@
 #include "EvaderAgent.h"
 #include "Evader/EvaderAIController.h"
 #include "Components/CapsuleComponent.h"
-#include "GameFramework/CharacterMovementComponent.h"
 #include "Kismet/KismetMathLibrary.h"
 
 AEvaderAgent::AEvaderAgent()
