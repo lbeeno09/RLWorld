@@ -9,10 +9,10 @@
 			"Type": "Runtime",
 			"LoadingPhase": "Default",
 			"AdditionalDependencies": [
-				"LearningAgents",
 				"Engine",
-				"LearningAgentsTraining",
-				"AIModule"
+				"AIModule",
+				"LearningAgents",
+				"LearningAgentsTraining"
 			]
 		}
 	],
@@ -29,23 +29,11 @@
 			"Enabled": true
 		},
 		{
-			"Name": "CameraShakePreviewer",
-			"Enabled": false
-		},
-		{
-			"Name": "GameplayCameras",
-			"Enabled": false
-		},
-		{
-			"Name": "StateTree",
-			"Enabled": true
-		},
-		{
 			"Name": "GameplayStateTree",
 			"Enabled": true
 		},
 		{
-			"Name": "CommonUI",
+			"Name": "Tensorboard",
 			"Enabled": true
 		}
 	]
